@@ -22,7 +22,7 @@ const Footer = () => {
           <div className="footer-col brand-col">
             <a href="#home" className="footer-brand">
               <span className="brand-mark">V</span>
-              <span className="brand-name">velora<span>.</span></span>
+              <span className="brand-name">velora</span>
             </a>
             <p className="brand-tagline">
               Timeless beauty and modern design crafted for elegant living space.

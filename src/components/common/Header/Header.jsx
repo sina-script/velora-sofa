@@ -14,7 +14,7 @@ const Header = () => {
 
         <div className="logo-wrapper">
           <a href="#home" className="logo-text">
-            Velora<span>.</span>
+            Velora
           </a>
         </div>
 
