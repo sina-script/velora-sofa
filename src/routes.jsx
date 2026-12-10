@@ -1,5 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "./components/layout/RootLayout";
+import Home from "./pages/Home/Home"
 
 const router = createBrowserRouter([
   {
@@ -7,8 +8,8 @@ const router = createBrowserRouter([
     element: <RootLayout/>,
     children: [
       {
-        index: true,
-        element: <h3>Choose an option</h3>,
+        index: <Home/>,
+        element: <Home/>,
       },
     ],
   },
