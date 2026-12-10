@@ -10,7 +10,7 @@ const ProductCard = ({
   price,
   tag,
 }) => {
-  const URL = `products/${id}-${title}`;
+  const URL = `/products/${id}`;
 
   return (
     <article className="product-card">

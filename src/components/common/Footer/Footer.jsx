@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./Footer.css";
+import { Link } from "react-router";
 
 const Footer = () => {
   const [email, setEmail] = useState("");
@@ -44,7 +45,7 @@ const Footer = () => {
           <div className="footer-col">
             <h4 className="footer-title">Quick Links</h4>
             <ul className="footer-links">
-              <li><a href="#home">Home</a></li>
+              <li><Link to="/">Home</Link></li>
               <li><a href="#collection">Collection</a></li>
               <li><a href="#about">About Us</a></li>
               <li><a href="#blog">Journal</a></li>

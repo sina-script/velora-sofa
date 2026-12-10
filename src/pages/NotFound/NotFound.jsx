@@ -1,4 +1,3 @@
-import React from "react";
 import "./NotFound.css";
 import { Link } from "react-router";
 
@@ -16,10 +15,6 @@ const NotFound = () => {
         <div className="not-found-actions">
           <Link to="/" className="not-found-home">
             Back to Home
-          </Link>
-
-          <Link to={-1} className="not-found-back">
-            Go Back
           </Link>
         </div>
       </div>

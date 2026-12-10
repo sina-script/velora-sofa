@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './Header.css';
+import { Link } from 'react-router';
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -21,7 +22,7 @@ const Header = () => {
 
         <nav className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
           <ul className="nav-list">
-            <li><a href="#home" className="nav-link">Home</a></li>
+            <li><Link to="/" className="nav-link">Home</Link></li>
             <li><a href="#explore" className="nav-link">Explore</a></li>
             <li><a href="#services" className="nav-link">Services</a></li>
             <li><a href="#about" className="nav-link">About Us</a></li>
