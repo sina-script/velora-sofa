@@ -1,7 +1,6 @@
 import React from "react";
 import "./ProductCard.css";
-
-
+import { Link } from "react-router";
 
 const ProductCard = ({
   id,
@@ -10,22 +9,24 @@ const ProductCard = ({
   category,
   price,
   tag,
-  badgeColor,
 }) => {
-
-
-  
+  const URL = `products/${id}-${title}`;
 
   return (
     <article className="product-card">
       <div className="product-image-box">
         {tag && <span className="product-tag">{tag}</span>}
 
-        <img className="product-image" src={image} alt={title} loading="lazy" />
+        <img
+          className="product-image"
+          src={image}
+          alt={title}
+          loading="lazy"
+        />
 
-        <button className="quick-add-btn" type="button">
+        <Link className="quick-add-btn" to={URL}>
           + Add to Bag
-        </button>
+        </Link>
       </div>
 
       <div className="product-details">
@@ -34,9 +35,10 @@ const ProductCard = ({
 
         <div className="product-footer">
           <span className="product-price">{price}</span>
-          <button className="view-link" type="button">
+
+          <Link className="view-link" to={URL}>
             View <span aria-hidden="true">↗</span>
-          </button>
+          </Link>
         </div>
       </div>
     </article>
