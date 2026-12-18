@@ -4,6 +4,7 @@ import { useNavigate, useParams } from "react-router";
 import { products } from "../../data/products";
 
 const Product = () => {
+  
   const { productId } = useParams();
   const [mainProduct, setMainProduct] = useState(null);
   const navigate = useNavigate();
@@ -19,7 +20,7 @@ const Product = () => {
     }
 
     setMainProduct(foundProduct);
-  }, [productId, navigate]);
+  }, [productId]);
 
   if (!mainProduct) {
     return null;
