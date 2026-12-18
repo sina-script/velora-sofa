@@ -1,13 +1,14 @@
-import React from "react";
+import React, { useEffect } from "react";
 import "./Home.css";
 import ProductCard from "../../components/common/ProductCard/ProductCard";
 import { products } from "../../data/products";
-
+import { useSearchParams } from "react-router";
 
 const Home = () => {
+
+
   return (
     <main className="home-container">
-
       <section className="compact-hero">
         <h1 className="hero-title">
           Simplicity, <em>Warmth</em> & Detail.
@@ -17,7 +18,6 @@ const Home = () => {
           your everyday space.
         </p>
 
-
         <div className="filter-bar">
           <button className="filter-btn active">All</button>
           <button className="filter-btn">Ceramics</button>
@@ -26,11 +26,10 @@ const Home = () => {
         </div>
       </section>
 
-
       <section className="products-container">
         <div className="products-grid">
           {products.map((product) => {
-            return <ProductCard key={product.id} {...product}/>;
+            return <ProductCard key={product.id} {...product} />;
           })}
         </div>
       </section>

@@ -9,13 +9,15 @@ function RootLayout() {
     return match.handle;
   })?.handle;
 
+  console.log(handleObj);
+
   return (
     <>
-      {!handleObj && <Header />}
+      {handleObj?.hideHeader ? "" : <Header />}
       <main>
         <Outlet />
       </main>
-      {!handleObj && <Footer />}
+      {handleObj?.hideFooter ? "" : <Footer />}
     </>
   );
 }
