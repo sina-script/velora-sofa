@@ -19,6 +19,22 @@ const router = createBrowserRouter([
         element: <Product />,
       },
       {
+        path:"explore",
+        element:<h3>Explore Page</h3>
+      },
+      {
+        path:"services",
+        element:<h3>Services Page</h3>
+      },
+      {
+        path:"about-us",
+        element:<h3>About us Page</h3>
+      },
+      {
+        path:"contact-us",
+        element:<h3>Contact us page</h3>
+      },
+      {
         path: "/*",
         element: <NotFound />,
         handle: { hideFooter: true, hideHeader: true },
