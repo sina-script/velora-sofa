@@ -4,6 +4,7 @@ import Home from "./pages/Home/Home";
 import Product from "./pages/Product/Product";
 import NotFound from "./pages/NotFound/NotFound";
 
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -24,6 +25,7 @@ const router = createBrowserRouter([
       },
     ],
   },
+
 ]);
 
 export default router;
