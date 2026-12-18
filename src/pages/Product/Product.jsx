@@ -20,7 +20,7 @@ const Product = () => {
     }
 
     setMainProduct(foundProduct);
-  }, [productId]);
+  }, []);
 
   if (!mainProduct) {
     return null;
