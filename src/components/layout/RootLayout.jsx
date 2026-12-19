@@ -1,7 +1,12 @@
 import React from "react";
 import Header from "../common/Header/Header";
 import Footer from "../common/Footer/Footer";
-import { Outlet, useLocation, useMatches } from "react-router";
+import {
+  Outlet,
+  useLocation,
+  useMatches,
+  ScrollRestoration,
+} from "react-router";
 
 function RootLayout() {
   const matches = useMatches();
@@ -9,10 +14,10 @@ function RootLayout() {
     return match.handle;
   })?.handle;
 
-  console.log(handleObj);
 
   return (
     <>
+      <ScrollRestoration />
       {handleObj?.hideHeader ? "" : <Header />}
       <main>
         <Outlet />
